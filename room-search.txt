@@ -1,0 +1,5 @@
+ROOM SEARCH FEATURE 
+1. Search rooms by type. 
+2. Check room availability. 
+3. Display room price. 
+4. Select a suitable room. 
